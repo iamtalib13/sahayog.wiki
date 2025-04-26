@@ -10,6 +10,7 @@ This section explains how to set up **Employees**, **Users**, **Branches**, **Re
    - **Department**
    - **Designation**
    - **Branch**
+   - **add all mandatory fields**
 3. Save the Employee record.
 
 🔹 **Note:**  
