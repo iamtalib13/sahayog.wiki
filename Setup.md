@@ -6,8 +6,7 @@ This section explains how to set up **Employees**, **Users**, **Branches**, **Re
 1. Navigate to **Doctype > Employee > New**.
 2. Fill in the following fields:
    - **Employee Name**
-   - **Employee ID**
-   - **Email ID** (mandatory)
+   - **Employee Number** (referred to as employee ID)
    - **Department**
    - **Designation**
    - **Branch**
