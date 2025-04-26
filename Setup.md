@@ -84,7 +84,8 @@ Zones allow for deeper segmentation of operational areas.
 ### Auto-creation of Users:
 Users are automatically created when an Employee is added, using the Employee's **email** and **employee number**.
 
-`from __future__ import unicode_literals
+`
+from __future__ import unicode_literals
 import frappe
 from frappe import _
 
@@ -143,6 +144,7 @@ def create_user(doc, method):
         frappe.db.rollback()
         frappe.log_error(message=str(e), title="Error creating user")
         frappe.throw(_("An unexpected error occurred: ") + str(e))
+
 `
 
 ### Fixed Masters:
