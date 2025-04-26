@@ -78,3 +78,12 @@ Zones allow for deeper segmentation of operational areas.
 | Region     | Higher-level geographic area               |
 | Division   | Organizes business units                   |
 | Zone       | Sub-divides territories for operations     |
+
+# 🔧 Customization
+
+### Auto-creation of Users:
+Users are automatically created when an Employee is added, using the Employee's **email** and **employee number**.
+
+### Fixed Masters:
+Pre-defined values for **Branch**, **Region**, **Division**, and **Zone** have been created via customization to maintain system integrity.
+
