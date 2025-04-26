@@ -1,3 +1,1 @@
 - A system user is created automatically using the email address entered in the employee form.
-- The created user will appear in the **Users List** under:
-  - **Settings > Users and Permissions > User**
