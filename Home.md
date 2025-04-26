@@ -39,23 +39,32 @@ For technical queries or contributions, feel free to open an issue or contact th
 
 ---
 
-**Maintained by:** IT Team Sahayog ✨  
-**Maintained by:** Team Sahayog ✨  
+**Maintained by:** IT Team Sahayog ✨ 
+**Contributors:**<br><br>
 
-**Contributors:**<br>
-
-<a href="https://github.com/iamtalib13" target="_blank">
-  <img src="https://github.com/iamtalib13.png" width="30" style="border-radius:50%;"/>
-  <b>Talib Sheikh</b>
-</a><br>
-
-<a href="https://github.com/Apeksha-Raut" target="_blank">
-  <img src="https://github.com/Apeksha-Raut.png" width="30" style="border-radius:50%;"/>
-  <b>Apeksha Raut</b>
-</a><br>
-
-<a href="https://github.com/arshadqureshi93" target="_blank">
-  <img src="https://github.com/arshadqureshi93.png" width="30" style="border-radius:50%;"/>
-  <b>Arshad Qureshi</b>
-</a>
-
+<table>
+  <tr>
+    <td>
+      <a href="https://github.com/iamtalib13" target="_blank">
+        <img src="https://github.com/iamtalib13.png" width="32" style="border-radius:50%; vertical-align:middle;"/>
+        <b style="vertical-align:middle;">iamtalib13</b> <span style="color:gray;">Talib Sheikh</span>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/Apeksha-Raut" target="_blank">
+        <img src="https://github.com/Apeksha-Raut.png" width="32" style="border-radius:50%; vertical-align:middle;"/>
+        <b style="vertical-align:middle;">Apeksha-Raut</b> <span style="color:gray;">Apeksha Raut</span>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/arshadqureshi93" target="_blank">
+        <img src="https://github.com/arshadqureshi93.png" width="32" style="border-radius:50%; vertical-align:middle;"/>
+        <b style="vertical-align:middle;">arshadqureshi93</b> <span style="color:gray;">Arshad Qureshi</span>
+      </a>
+    </td>
+  </tr>
+</table>
