@@ -38,27 +38,34 @@ Stay tuned — more detailed pages are coming soon!
 For technical queries or contributions, feel free to open an issue or contact the dev team.
 
 ---
-**Maintained by:** Team Sahayog ✨  
+
+**Maintained by:** IT Team Sahayog ✨  
 
 **Contributors:**<br><br>
 
 <table>
   <tr>
-    <td style="padding: 6px 0;">
-      <img src="https://github.com/iamtalib13.png" width="32" height="32" style="border-radius:50%; vertical-align:middle; margin-right:8px;">
-      <b>Talib Sheikh</b> – <span style="color:gray;">iamtalib13</span>
+    <td>
+      <a href="https://github.com/iamtalib13" target="_blank">
+        <img src="https://github.com/iamtalib13.png" width="32" style="border-radius:50%; vertical-align:middle;"/>
+        <b style="vertical-align:middle;">iamtalib13</b> <span style="color:gray;">Talib Sheikh</span>
+      </a>
     </td>
   </tr>
   <tr>
-    <td style="padding: 6px 0;">
-      <img src="https://github.com/Apeksha-Raut.png" width="32" height="32" style="border-radius:50%; vertical-align:middle; margin-right:8px;">
-      <b>Apeksha Raut</b> – <span style="color:gray;">Apeksha-Raut</span>
+    <td>
+      <a href="https://github.com/Apeksha-Raut" target="_blank">
+        <img src="https://github.com/Apeksha-Raut.png" width="32" style="border-radius:50%; vertical-align:middle;"/>
+        <b style="vertical-align:middle;">Apeksha-Raut</b> <span style="color:gray;">Apeksha Raut</span>
+      </a>
     </td>
   </tr>
   <tr>
-    <td style="padding: 6px 0;">
-      <img src="https://github.com/arshadqureshi93.png" width="32" height="32" style="border-radius:50%; vertical-align:middle; margin-right:8px;">
-      <b>Arshad Qureshi</b> – <span style="color:gray;">arshadqureshi93</span>
+    <td>
+      <a href="https://github.com/arshadqureshi93" target="_blank">
+        <img src="https://github.com/arshadqureshi93.png" width="32" style="border-radius:50%; vertical-align:middle;"/>
+        <b style="vertical-align:middle;">arshadqureshi93</b> <span style="color:gray;">Arshad Qureshi</span>
+      </a>
     </td>
   </tr>
 </table>
