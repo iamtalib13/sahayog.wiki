@@ -22,7 +22,7 @@ Initial configurations required before using the system:
 
 Explore different functional modules of Sahayog ERP:
 
-- [CRM Module](/Sahayog-CRM.md)
+- [CRM Module](./Sahayog-CRM.md)
 - [Project Module](./Modules/Project.md)
 - [Ticket Management](./Modules/Ticket.md)
 - [Procurement Module](./Modules/Procurement.md)
