@@ -1,4 +1,9 @@
+<p align="left">
+  <img src="https://sahayogmultistate.com/wp-content/uploads/2024/05/Sahayog-Website-Logo-1-1.png" alt="Sahayog Logo" width="300">
+</p>
+
 # Welcome to the Sahayog ERP Documentations 👋
+
 
 This wiki serves as the official documentation hub for **Sahayog ERP** — a custom ERP solution built using the **Frappe Framework**.
 
