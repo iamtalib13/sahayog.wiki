@@ -1,5 +1,3 @@
-# CRM Overview
-
 Sahayog CRM is a specialized module for lead tracking and management.
 
 Key goals:
