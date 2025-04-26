@@ -84,8 +84,8 @@ Zones allow for deeper segmentation of operational areas.
 ### Auto-creation of Users
 When a new Employee is created, a corresponding User is automatically generated based on the Employee's email and employee number.
 
-Code Reference:
-Implemented in sahayog/doc_events/create_user_from_employee.py
+[create_user_from_employee.py](https://your-repo-url/sahayog/doc_events/create_user_from_employee.py)
+
 
 ### Fixed Masters:
 Pre-defined values for **Branch**, **Region**, **Division**, and **Zone** have been created via customization to maintain system integrity.
