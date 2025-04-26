@@ -1,4 +1,3 @@
-# System Setup (Employees, Users, Branches, Regions, Divisions, Zones)
 
 This section explains the steps required to set up Employees, Users, Branches, Regions, Divisions, and Zones in the Sahayog CRM system.
 
