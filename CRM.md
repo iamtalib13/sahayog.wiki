@@ -1,4 +1,4 @@
-# Sahayog CRM
+# Home
 ## Introduction
 ## Setup Guide
 `#code`
