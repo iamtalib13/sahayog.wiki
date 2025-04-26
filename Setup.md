@@ -1,5 +1,4 @@
-# 📚 System Setup - Sahayog CRM
-
+#Sahayog System Setup
 This section explains how to set up **Employees**, **Users**, **Branches**, **Regions**, **Divisions**, and **Zones** in the **Sahayog CRM** system.
 
 ## 👤 How to Add an Employee
