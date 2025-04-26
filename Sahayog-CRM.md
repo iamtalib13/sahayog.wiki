@@ -17,3 +17,4 @@ Built using:
 - Python
 - JavaScript
 - MariaDB 10.6.21
+
