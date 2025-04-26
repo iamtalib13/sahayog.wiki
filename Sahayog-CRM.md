@@ -1,5 +1,3 @@
-# Sahayog CRM
-
 Welcome to the documentation for **Sahayog CRM**.
 
 Here you will find complete details about the CRM module built under the Sahayog system.
