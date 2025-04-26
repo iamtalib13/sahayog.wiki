@@ -41,7 +41,7 @@ For technical queries or contributions, feel free to open an issue or contact th
 
 **Maintained by:** IT Team Sahayog ✨  
 
-**Contributors:**<br><br>
+**Contributors:**
 
 <table>
   <tr>
