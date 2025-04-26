@@ -40,9 +40,22 @@ For technical queries or contributions, feel free to open an issue or contact th
 ---
 
 **Maintained by:** IT Team Sahayog ✨  
+**Maintained by:** Team Sahayog ✨  
 
-**Contributors:**
-- [![Talib Sheikh](https://github.com/iamtalib13.png?size=20) **Talib Sheikh**](https://github.com/iamtalib13)
-- [![Apeksha Raut](https://github.com/Apeksha-Raut.png?size=20) **Apeksha Raut**](https://github.com/Apeksha-Raut)
-- [![Arshad Qureshi](https://github.com/arshadqureshi93.png?size=20) **Arshad Qureshi**](https://github.com/arshadqureshi93)
+**Contributors:**<br>
+
+<a href="https://github.com/iamtalib13" target="_blank">
+  <img src="https://github.com/iamtalib13.png" width="30" style="border-radius:50%;"/>
+  <b>Talib Sheikh</b>
+</a><br>
+
+<a href="https://github.com/Apeksha-Raut" target="_blank">
+  <img src="https://github.com/Apeksha-Raut.png" width="30" style="border-radius:50%;"/>
+  <b>Apeksha Raut</b>
+</a><br>
+
+<a href="https://github.com/arshadqureshi93" target="_blank">
+  <img src="https://github.com/arshadqureshi93.png" width="30" style="border-radius:50%;"/>
+  <b>Arshad Qureshi</b>
+</a>
 
