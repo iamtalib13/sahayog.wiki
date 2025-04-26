@@ -39,5 +39,10 @@ For technical queries or contributions, feel free to open an issue or contact th
 
 ---
 
-**Maintained by:** Team Sahayog ✨  
-**Powered by:** [Frappe](https://frappeframework.com/) + [ERPNext](https://erpnext.com/)
+**Maintained by:** IT Team Sahayog ✨  
+
+**Contributors:**
+- [![Talib Sheikh](https://github.com/iamtalib13.png?size=20) **Talib Sheikh**](https://github.com/iamtalib13)
+- [![Apeksha Raut](https://github.com/Apeksha-Raut.png?size=20) **Apeksha Raut**](https://github.com/Apeksha-Raut)
+- [![Arshad Qureshi](https://github.com/arshadqureshi93.png?size=20) **Arshad Qureshi**](https://github.com/arshadqureshi93)
+
