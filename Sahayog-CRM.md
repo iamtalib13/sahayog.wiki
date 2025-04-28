@@ -121,5 +121,14 @@ This report is implemented through a Script Report in the SCRM module.
 
 ### Dashboard 
 
+In the Sahayog CRM portal, two primary lead views have been created:
+
+- **My Leads**
+  - Leads owned by the logged-in user.
+- **Assigned To Me**
+  - Leads assigned to the logged-in user via the `_assign` field.
+
+Both views are presented in a customized portal page under the CRM module for quick user access.
+
 ### Workspace
 
