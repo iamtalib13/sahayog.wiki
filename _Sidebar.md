@@ -7,4 +7,4 @@
 - [🤝 Sahayog CRM](Sahayog%20CRM)
   - [🔹 CRM Overview](Sahayog%20CRM#crm-overview)
 - [🎫 Ticket Management](Sahayog%20Ticket)
-- [🛒 Procurement](Sahayog%20Asset)
+- [🛒 Procurement](Procurement)
