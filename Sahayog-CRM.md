@@ -46,6 +46,7 @@ Under the **CRM Lead** Doctype, several custom fields were added to enhance lead
 The following **custom fields** were added to the **CRM Lead** Doctype:
 
 `json
+
  {
                 "label": "Product",
                 "fieldname": "custom_product",
