@@ -76,6 +76,46 @@ This patch file automates the process of adding these fields to the **CRM Lead**
 
 ### Report
 
+#### 📈 Lead Conversion Rate Report
+
+The **Lead Conversion Rate Report** is a Script Report added under the **SCRM** module.
+
+This report helps in tracking:
+- The total number of leads assigned to or owned by the current user.
+- The number of leads that have been successfully converted.
+- The lead conversion rate (%) calculated as:
+  
+  > **Conversion Rate (%) = (Converted Leads / Total Leads) × 100**
+
+📋 Key Features
+- **User-specific** data: Each user sees only their own leads (where they are Lead Owner or Assigned user).
+- **Filter### 📋 Key Features
+- **User-specific** data: Each user sees only their own leads (where they are Lead Owner or Assigned user).
+- **Filters available**:
+  - **Status**: Filter leads by their current status.
+  - **Source**: Filter leads by their lead source.
+s available**:
+  - **Status**: Filter leads by their current status.
+  - **Source**: Filter leads by their lead source.
+
+📊 Report Columns
+| Metric                | Value |
+|------------------------|-------|
+| Total Leads            | Number |
+| Converted Leads        | Number |
+| Conversion Rate (%)    | Percentage |
+
+📂 Script Location
+This report is implemented through a Script Report in the SCRM module.
+
+- **Report Name**: `conversion_rate_report`
+- **GitHub Reference**: [conversion_rate_report.py](https://github.com/iamtalib13/sahayog/blob/version-15/sahayog/scrm/report/conversion_rate_report/conversion_rate_report.py)
+
+📑 Notes
+- If no leads are found, the conversion rate is shown as 0%.
+- Only leads relevant to the logged-in user are considered.
+
+
 ### Dashboard 
 
 ### Workspace
