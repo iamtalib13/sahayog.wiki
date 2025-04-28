@@ -75,29 +75,6 @@ The following **custom fields** were added to the **CRM Lead** Doctype:
 ```
 
 
-- **Product**:
-  - **Field Type**: Link
-  - **Description**: This field allows the selection of a product for the lead. It is linked to the **Product** Doctype, making it mandatory to select a product when creating a lead.
-  - **Field Name**: `custom_product`
-  - **Insert After**: `custom_sahayog_tab_break`
-  - **Required**: Yes
-  - **Options**: Product
-
-- **Product Name**:
-  - **Field Type**: Data
-  - **Description**: This field automatically fetches and displays the name of the product associated with the lead. It fetches the value from the selected **Product** field.
-  - **Field Name**: `custom_product_name`
-  - **Insert After**: `custom_product`
-  - **Fetch From**: `custom_product.product_name`
-
-- **Lead Owner Branch**:
-  - **Field Type**: Link
-  - **Description**: This field allows the selection of a branch that owns the lead. It represents the branch of the person who created the lead. It is linked to the **Branch** Doctype.
-  - **Field Name**: `custom_lead_owner_branch`
-  - **Insert After**: `custom_product_name`
-  - **Required**: No
-  - **Options**: Branch
-
 These custom fields ensure that each lead is associated with the correct product, product name, and the branch of the person who created the lead, enabling more efficient tracking and management of leads.
 
 These custom fields were added via a patch file, which can be found in the following [GitHub link](https://github.com/iamtalib13/sahayog/blob/version-15/sahayog/patches/custom_fields/add_custom_fields_for_lead.py).
