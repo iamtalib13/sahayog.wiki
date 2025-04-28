@@ -72,6 +72,7 @@ The following **custom fields** were added to the **CRM Lead** Doctype:
     "ignore_user_permissions": true
   }
 ]
+```
 
 
 - **Product**:
