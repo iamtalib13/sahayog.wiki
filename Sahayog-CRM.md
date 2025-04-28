@@ -20,6 +20,7 @@ Key goals:
 - MariaDB 10.6.21
 
 ## Getting Started
+Navigate through the sidebar to find guides, module overviews, and how-tos.
 
 ### Custom Module
 
