@@ -19,22 +19,21 @@ Key goals:
 - JavaScript
 - MariaDB 10.6.21
 
-## Custom Module
+## Getting Started
+
+### Custom Module
 
 A custom module named **SCRM (Sahayog CRM)** was created to enhance the functionality of lead management and product tracking.
 
 ### Custom Module Features:
-- **Custom DocTypes**: The module includes custom DocTypes such as **Product** and **CRM Lead**.
+- **Custom DocTypes**: The module includes custom DocTypes such as **Product**.
 - **Scripts and Pages**: Custom scripts and pages were developed to support the integration of products with leads, including handling mandatory product selection when creating a lead.
 - **Lead Management**: The module helps in associating leads with specific products, enabling better product-wise tracking.
 
 All necessary components like custom DocTypes, scripts, and pages were developed under this module, ensuring seamless integration between the product management system and the lead tracking system.
 
+### Doctypes
 
-## Getting Started
-
-## Doctypes
-
-## Custom Fields
+### Custom Fields
 
 
