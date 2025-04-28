@@ -25,7 +25,7 @@ Key goals:
 
 A custom module named **SCRM (Sahayog CRM)** was created to enhance the functionality of lead management and product tracking.
 
-### Custom Module Features:
+#### Custom Module Features:
 - **Custom DocTypes**: The module includes custom DocTypes such as **Product**.
 - **Scripts and Pages**: Custom scripts and pages were developed to support the integration of products with leads, including handling mandatory product selection when creating a lead.
 - **Lead Management**: The module helps in associating leads with specific products, enabling better product-wise tracking.
