@@ -4,7 +4,6 @@ Here you will find complete details about the CRM module built under the Sahayog
 
 ---
 
-
 ## CRM Overview
 
 Sahayog CRM is a specialized module for lead tracking and management.
@@ -27,7 +26,6 @@ Key goals:
 
 ---
 
-
 ## Getting Started
 Navigate through the sidebar to find guides, module overviews, and how-tos.
 
@@ -43,7 +41,6 @@ All necessary components like custom DocTypes, scripts, report, dashboard, and w
 
 ---
 
-
 ### Doctypes
 
 The following **custom doctypes** are created under the **SCRM** module:
@@ -51,7 +48,6 @@ The following **custom doctypes** are created under the **SCRM** module:
 - **Product**: Manages products with fields like **Product Code** and **Product Name**.
 
 ---
-
 
 ### Custom Fields
 
@@ -94,8 +90,8 @@ These custom fields ensure that each lead is associated with the correct product
 These custom fields were added via a patch file, which can be found in the following [GitHub link](https://github.com/iamtalib13/sahayog/blob/version-15/sahayog/patches/custom_fields/add_custom_fields_for_lead.py).
 
 This patch file automates the process of adding these fields to the **CRM Lead** Doctype, ensuring consistency and ease of deployment across the system.
----
 
+---
 
 ### Report
 
