@@ -132,3 +132,13 @@ Both views are presented in a customized portal page under the CRM module for qu
 
 ### Workspace
 
+- **Workspace Name**: Sahayog CRM
+- **Accessible Role**: Sales User
+- **Key Links**:
+  - Create Lead
+  - View My Leads
+  - Assigned To Me
+  - Lead Conversion Rate Report
+- **Purpose**: Faster lead tracking, assignment handling, and product-based management.
+
+
