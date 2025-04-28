@@ -13,8 +13,8 @@ Key goals:
 - Increase team productivity through centralized management
 
 Built using:
-- Frappe Framework v15
-- Frappe CRM (Main)
+- Frappe Framework (branch - version-15)
+- Frappe CRM (branch - main)
 - Python
 - JavaScript
 - MariaDB 10.6.21
