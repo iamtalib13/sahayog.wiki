@@ -30,7 +30,7 @@ A custom module named **SCRM (Sahayog CRM)** was created to enhance the function
 - **Scripts and Pages**: Custom scripts and pages were developed to support the integration of products with leads, including handling mandatory product selection when creating a lead.
 - **Lead Management**: The module helps in associating leads with specific products, enabling better product-wise tracking.
 
-All necessary components like custom DocTypes, scripts, report, and pages were developed under this module, ensuring seamless integration between the product management system and the lead tracking system.
+All necessary components like custom DocTypes, scripts, report, dashboard, and workspace were developed under this module, ensuring seamless integration between the product management system and the lead tracking system.
 
 ### Doctypes
 
