@@ -20,7 +20,6 @@
   - [🔹 Prerequisites](Sahayog%20CRM#prerequisites)
   - [🔹 Getting Started](Sahayog%20CRM#getting-started)
   - [🔹 Custom Module](Sahayog%20CRM#custom-module)
-  - [🔹 Custom Module Features](Sahayog%20CRM#custom-module-features)
   - [🔹 Doctypes](Sahayog%20CRM#doctypes)
   - [🔹 Custom Fields](Sahayog%20CRM#custom-fields)
 - [🎫 Ticket Management](Sahayog%20Ticket)
