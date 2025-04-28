@@ -35,24 +35,43 @@ The **Sahayog New Branch Setup** project is built as a **custom solution** tailo
 
 ---
 
-## Customizations in Sahayog New Branch Setup
 
-### 1. **Custom Project Workflow**
+## 1. **Custom Project Workflow**
    - A dedicated project is created for each new branch setup.
    - Key stages of the setup process are broken into discrete tasks, ensuring clear accountability.
    - Tasks are assigned to appropriate employees based on their roles.
 
-### 2. **Doctype: Project**
-   - A **Project** document is created for each new branch.
-   - **Purpose**: To track high-level project details such as timelines, milestones, and status updates.
+## 2. Doctype: Project
 
-**Fields Included:**
-- **Project Name**: The new branch’s name.
-- **Branch Location**: Location of the new branch (city/area).
-- **Expected Start Date** and **Expected End Date**: For tracking project timelines.
-- **Notes**: Any special instructions or additional information.
+A **Project** document is created for each new branch. This helps in managing and tracking the high-level details of the new branch setup.
 
-### 3. **Doctype: Task**
+### Purpose:
+- To track the overall project details such as timelines, milestones, and status updates.
+- Provides an overview of the branch setup process, from initiation to completion.
+
+### Fields Included:
+
+- **Project Name**: The name of the new branch.
+- **From Template**: A predefined template for new branch setup, which includes all the necessary tasks and sub-tasks.
+- **Zone**: The geographical zone of the new branch.
+- **Region**: The specific region in which the branch is located.
+- **Division**: The division under which the branch falls.
+- **Expected Start Date**: The expected date for the start of the branch setup.
+- **Expected End Date**: The expected date for the completion of the branch setup.
+- **% Complete Method**: The method for calculating the completion percentage, based on the completion status of tasks.
+- **Branch Status**: Automatically updated status based on task completion. The possible values are:
+  - **Not Started**: When no tasks are completed.
+  - **Under Development**: When some tasks are in progress.
+  - **Live**: When all tasks are completed, and the branch is operational.
+
+### Project Manager:
+The **Project Manager** is the person responsible for managing the branch setup. This role can only be assigned within the Project doctype and will oversee the task progress, timelines, and completion.
+
+### Notes:
+- The **Fields** listed above are currently mandatory, but additional fields may be added or removed as per the project requirements in the future.
+
+
+## 3. **Doctype: Task**
    - Tasks are created for each key activity in the branch setup process.
    - **Purpose**: To break down the project into smaller, manageable activities.
 
