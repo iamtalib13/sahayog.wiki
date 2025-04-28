@@ -93,10 +93,6 @@ This report helps in tracking:
 - **User-specific** data: Each user sees only their own leads (where they are Lead Owner or Assigned user).
 - **Filters available**:
   - **Status**: Filter leads by their current status.
-  - **Source**: Filter leads by their lead source.
-s available**:
-  - **Status**: Filter leads by their current status.
-  - **Source**: Filter leads by their lead source.
 
 📊 Report Columns
 | Metric                | Value |
