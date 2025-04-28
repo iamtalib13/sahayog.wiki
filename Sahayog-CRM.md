@@ -2,6 +2,9 @@ Welcome to the documentation for **Sahayog CRM**.
 
 Here you will find complete details about the CRM module built under the Sahayog system.
 
+---
+
+
 ## CRM Overview
 
 Sahayog CRM is a specialized module for lead tracking and management.
@@ -12,12 +15,18 @@ Key goals:
 - Manage product-wise lead mapping
 - Increase team productivity through centralized management
 
+---
+
+
 ## Prerequisites
 - Frappe Framework (branch - version-15)
 - Frappe CRM (branch - main)
 - Python
 - JavaScript
 - MariaDB 10.6.21
+
+---
+
 
 ## Getting Started
 Navigate through the sidebar to find guides, module overviews, and how-tos.
@@ -32,11 +41,16 @@ A custom module named **SCRM (Sahayog CRM)** was created to enhance the function
 
 All necessary components like custom DocTypes, scripts, report, dashboard, and workspace were developed under this module, ensuring seamless integration between the product management system and the lead tracking system.
 
+---
+
+
 ### Doctypes
 
 The following **custom doctypes** are created under the **SCRM** module:
 
 - **Product**: Manages products with fields like **Product Code** and **Product Name**.
+
+---
 
 
 ### Custom Fields
@@ -80,6 +94,8 @@ These custom fields ensure that each lead is associated with the correct product
 These custom fields were added via a patch file, which can be found in the following [GitHub link](https://github.com/iamtalib13/sahayog/blob/version-15/sahayog/patches/custom_fields/add_custom_fields_for_lead.py).
 
 This patch file automates the process of adding these fields to the **CRM Lead** Doctype, ensuring consistency and ease of deployment across the system.
+---
+
 
 ### Report
 
@@ -118,6 +134,7 @@ This report is implemented through a Script Report in the SCRM module.
 - If no leads are found, the conversion rate is shown as 0%.
 - Only leads relevant to the logged-in user are considered.
 
+---
 
 ### Dashboard 
 
@@ -129,6 +146,8 @@ In the Sahayog CRM portal, two primary lead views have been created:
   - Leads assigned to the logged-in user via the `_assign` field.
 
 Both views are presented in a customized portal page under the CRM module for quick user access.
+
+---
 
 ### Workspace
 
