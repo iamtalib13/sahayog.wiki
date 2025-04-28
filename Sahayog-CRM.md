@@ -132,13 +132,20 @@ Both views are presented in a customized portal page under the CRM module for qu
 
 ### Workspace
 
-- **Workspace Name**: Sahayog CRM
-- **Accessible Role**: Sales User
-- **Key Links**:
-  - Create Lead
-  - View My Leads
-  - Assigned To Me
-  - Lead Conversion Rate Report
-- **Purpose**: Faster lead tracking, assignment handling, and product-based management.
+## Workspace Access
+
+The **Sahayog CRM** workspace is role-based.
+
+Currently assigned to:
+- Sales User role
+
+Upcoming additions:
+- Senior Sales Executive
+- Sales Manager
+- Sales Coordinator
+- Business Development Executive
+- Branch Manager
+
+This will allow all sales team members to access CRM features from a centralized workspace.
 
 
