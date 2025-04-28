@@ -23,7 +23,7 @@
     - [🔸 Doctypes](Sahayog%20CRM#doctypes)
     - [🔸 Custom Fields](Sahayog%20CRM#custom-fields)
     - [🔸 Report](Sahayog%20CRM#report)
-      - [📈 Lead Conversion Rate Report](Sahayog%20CRM#lead-conversion-rate-report)
+      - [📈 Lead Conversion Rate Report](Sahayog%20CRM#-lead-conversion-rate-report)
     - [🔸 Dashboard](Sahayog%20CRM#dashboard)
     - [🔸 Workspace](Sahayog%20CRM#workspace)
 - [🎫 Ticket Management](Sahayog%20Ticket)
