@@ -41,4 +41,32 @@ The following **custom doctypes** are created under the **SCRM** module:
 
 ### Custom Fields
 
+Under the **CRM Lead** Doctype, several custom fields were added to enhance lead management. These fields enable the integration of product and branch details with each lead, making product-wise tracking mandatory during lead creation.
+
+The following **custom fields** were added to the **CRM Lead** Doctype:
+
+- **Product**:
+  - **Field Type**: Link
+  - **Description**: This field allows the selection of a product for the lead. It is linked to the **Product** Doctype, making it mandatory to select a product when creating a lead.
+  - **Field Name**: `custom_product`
+  - **Insert After**: `custom_sahayog_tab_break`
+  - **Required**: Yes
+  - **Options**: Product
+
+- **Product Name**:
+  - **Field Type**: Data
+  - **Description**: This field automatically fetches and displays the name of the product associated with the lead. It fetches the value from the selected **Product** field.
+  - **Field Name**: `custom_product_name`
+  - **Insert After**: `custom_product`
+  - **Fetch From**: `custom_product.product_name`
+
+- **Lead Owner Branch**:
+  - **Field Type**: Link
+  - **Description**: This field allows the selection of a branch that owns the lead. It is linked to the **Branch** Doctype.
+  - **Field Name**: `custom_lead_owner_branch`
+  - **Insert After**: `custom_product_name`
+  - **Required**: No
+  - **Options**: Branch
+
+These custom fields ensure that each lead is associated with the correct product, product name, and branch, allowing for better tracking and management of leads across the organization.
 
