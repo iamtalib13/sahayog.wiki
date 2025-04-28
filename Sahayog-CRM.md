@@ -45,6 +45,37 @@ Under the **CRM Lead** Doctype, several custom fields were added to enhance lead
 
 The following **custom fields** were added to the **CRM Lead** Doctype:
 
+`json
+ {
+                "label": "Product",
+                "fieldname": "custom_product",
+                "fieldtype": "Link",
+                "insert_after": "custom_sahayog_tab_break",
+                "reqd": 1,
+                "options": "Product",
+                "ignore_user_permissions": True,
+               
+            },
+
+            {
+                "label": "Product Name",
+                "fieldname": "custom_product_name",
+                "fieldtype": "Data",
+                "insert_after": "custom_product",
+                "fetch_from": "custom_product.product_name",
+               
+            },
+
+            {
+                "label": "Lead Owner Branch",
+                "fieldname": "custom_lead_owner_branch",
+                "fieldtype": "Link",
+                "insert_after": "custom_product_name",
+                "options": "Branch",
+                "ignore_user_permissions": True,
+        
+            }`
+
 - **Product**:
   - **Field Type**: Link
   - **Description**: This field allows the selection of a product for the lead. It is linked to the **Product** Doctype, making it mandatory to select a product when creating a lead.
