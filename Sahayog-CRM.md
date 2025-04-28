@@ -45,37 +45,34 @@ Under the **CRM Lead** Doctype, several custom fields were added to enhance lead
 
 The following **custom fields** were added to the **CRM Lead** Doctype:
 
-`json
+```json
+[
+  {
+    "label": "Product",
+    "fieldname": "custom_product",
+    "fieldtype": "Link",
+    "insert_after": "custom_sahayog_tab_break",
+    "reqd": 1,
+    "options": "Product",
+    "ignore_user_permissions": true
+  },
+  {
+    "label": "Product Name",
+    "fieldname": "custom_product_name",
+    "fieldtype": "Data",
+    "insert_after": "custom_product",
+    "fetch_from": "custom_product.product_name"
+  },
+  {
+    "label": "Lead Owner Branch",
+    "fieldname": "custom_lead_owner_branch",
+    "fieldtype": "Link",
+    "insert_after": "custom_product_name",
+    "options": "Branch",
+    "ignore_user_permissions": true
+  }
+]
 
- {
-                "label": "Product",
-                "fieldname": "custom_product",
-                "fieldtype": "Link",
-                "insert_after": "custom_sahayog_tab_break",
-                "reqd": 1,
-                "options": "Product",
-                "ignore_user_permissions": True,
-               
-            },
-
-            {
-                "label": "Product Name",
-                "fieldname": "custom_product_name",
-                "fieldtype": "Data",
-                "insert_after": "custom_product",
-                "fetch_from": "custom_product.product_name",
-               
-            },
-
-            {
-                "label": "Lead Owner Branch",
-                "fieldname": "custom_lead_owner_branch",
-                "fieldtype": "Link",
-                "insert_after": "custom_product_name",
-                "options": "Branch",
-                "ignore_user_permissions": True,
-        
-            }`
 
 - **Product**:
   - **Field Type**: Link
