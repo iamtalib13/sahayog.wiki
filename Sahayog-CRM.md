@@ -150,7 +150,6 @@ This will allow all sales team members to access CRM features from a centralized
 
 1. **Shortcut Link to CRM Portal**:
    - A shortcut link labeled **CRM Portal** allows users to easily navigate to the CRM portal.
-   - **Link**: [CRM Portal](#)
 
 2. **Status Wise Leads**:
    - A **chart** that shows the distribution of leads according to their current status (e.g., Pending, Converted, etc.).
