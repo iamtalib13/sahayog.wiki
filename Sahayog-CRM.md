@@ -132,8 +132,6 @@ Both views are presented in a customized portal page under the CRM module for qu
 
 ### Workspace
 
-## Workspace Access
-
 The **Sahayog CRM** workspace is role-based.
 
 Currently assigned to:
