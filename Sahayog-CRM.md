@@ -62,11 +62,10 @@ The following **custom fields** were added to the **CRM Lead** Doctype:
 
 - **Lead Owner Branch**:
   - **Field Type**: Link
-  - **Description**: This field allows the selection of a branch that owns the lead. It is linked to the **Branch** Doctype.
+  - **Description**: This field allows the selection of a branch that owns the lead. It represents the branch of the person who created the lead. It is linked to the **Branch** Doctype.
   - **Field Name**: `custom_lead_owner_branch`
   - **Insert After**: `custom_product_name`
   - **Required**: No
   - **Options**: Branch
 
-These custom fields ensure that each lead is associated with the correct product, product name, and branch, allowing for better tracking and management of leads across the organization.
-
+These custom fields ensure that each lead is associated with the correct product, product name, and the branch of the person who created the lead, enabling more efficient tracking and management of leads.
