@@ -1,127 +1,149 @@
-# **New Branch Setup - Project Management Documentation**
+# 📄 Sahayog New Branch Setup Project Documentation
 
-### **1. Project Overview**
+Welcome to the documentation for **Sahayog New Branch Setup Project**.
 
-The **New Branch Setup** project for the **Sahayog Multistate Credit Cooperative Society** focuses on all the key processes involved in setting up a new branch, from acquisition to inauguration. The project covers everything from procurement to asset management, ensuring efficient task execution and transparent monitoring. This is facilitated using a customized **Project Management System** developed by the **Sahayog IT Software Team**.
-
----
-
-### **2. Key Stakeholders**
-
-The project is being overseen by several key stakeholders, each with distinct roles and responsibilities:
-
-| **Stakeholder**       | **Role**                                  | **Responsibilities**                                                        |
-|-----------------------|-------------------------------------------|----------------------------------------------------------------------------|
-| **CFO - Bhatia Sir**   | Financial Oversight                       | Ensures overall financial management and cost control of the project.      |
-| **Project Execution - Omair Khan Sir** | Project Execution & Monitoring | Manages task assignment and ensures timely completion of all tasks.       |
-| **Sahayog IT Software Team** | System Development and Support | Develops and manages the customized Project Management System.             |
+Here you will find complete details about the New Branch Setup module built under the Sahayog system.
 
 ---
 
-### **3. Project Phases and Task Breakdown**
+## Project Overview
 
-The project is broken down into several critical tasks, each vital to ensuring the new branch is operational from day one. Below is a detailed breakdown of these tasks:
+**Sahayog New Branch Setup** is a specialized project management module for establishing a new branch office from start to finish.
 
-| **Task Number** | **Task Name**                    | **Objective**                                      | **Assigned To**                        |
-|-----------------|-----------------------------------|--------------------------------------------------|----------------------------------------|
-| **Task 1**      | Acquisition of the Property      | Finalizing and securing the property for the branch. | Managed by **Omair Khan Sir**          |
-| **Task 2**      | Letter of Intent                 | Draft and send a formal letter of intent to property owners. | Managed by **Omair Khan Sir**          |
-| **Task 3**      | Agreement and Handover           | Finalizing the agreement and completing the handover. | Managed by **Omair Khan Sir**          |
-| **Task 4**      | Manpower Recruitment             | Hiring necessary personnel for the new branch. | Managed by **HR Team** and **Omair Khan Sir** |
-| **Task 5**      | Vendor Allocation                | Allocate vendors for services like construction, furniture, etc. | Managed by **Omair Khan Sir**          |
-| **Task 6**      | Infrastructure Development Work  | Oversee construction and renovations.            | Managed by **Omair Khan Sir** and **Construction Team** |
-| **Task 7**      | IT Hardware Installation         | Install IT hardware including servers, computers, etc. | Managed by **Sahayog IT Software Team** |
-| **Task 8**      | IT Software Installation         | Install and activate all required software systems. | Managed by **Sahayog IT Software Team** |
-| **Task 9**      | Handover to Business Team        | Ensure all infrastructure and IT systems are ready for use. | Managed by **Omair Khan Sir**          |
-| **Task 10**     | Training and Onboarding          | Conduct training and onboarding sessions for all staff members. | Managed by **HR Team** and **Omair Khan Sir** |
-| **Task 11**     | Ready for Inauguration           | Ensure all preparations for the inauguration event are completed. | Managed by **Omair Khan Sir** and **Marketing Team** |
+### Key Goals:
+- Centralized planning and tracking of branch setup activities.
+- Breakdown of tasks to ensure smooth execution from property acquisition to inauguration.
+- Responsible task assignment for seamless project execution.
+- Transparent monitoring and efficient collaboration between team members.
 
 ---
 
-### **4. Key Responsibilities**
+## Prerequisites
 
-The responsibilities for each role are critical to the successful execution of the project. Below is a summary of each stakeholder's responsibilities:
-
-| **Role**               | **Responsibility**                                                         |
-|------------------------|---------------------------------------------------------------------------|
-| **Omair Khan Sir**      | Assigns tasks to the team, monitors the progress of each task, and ensures timely execution of all project milestones. |
-| **Sahayog IT Software Team** | Develops and maintains the **Project Management System** used for tracking tasks and ensuring smooth communication. |
-| **CFO - Bhatia Sir**    | Oversees the financial aspects of the project, ensuring it stays within budget and meets all financial objectives. |
-
----
-
-### **5. Task Execution and Monitoring**
-
-Each task is assigned to specific team members for execution, and the progress is continuously monitored by **Omair Khan Sir**. The status of each task will be updated regularly in the **Project Management System**, which is customized by the **Sahayog IT Software Team** to suit the needs of the project.
-
-| **Task**                       | **Execution Monitoring**                                             | **Monitoring Tool**            |
-|---------------------------------|---------------------------------------------------------------------|--------------------------------|
-| **All Tasks**                   | **Omair Khan Sir** ensures that tasks are being carried out according to the project timeline. | Customized **Project Management System** |
-| **Ongoing Tasks**               | Regular check-ins by **Omair Khan Sir** to monitor task completion and address any bottlenecks. | Task completion tracked within the system. |
+- **Frappe Framework** (branch - version-15)
+- **ERPNext Project Module** (branch - version-15)
+- **Python**
+- **JavaScript**
+- **MariaDB 10.6.21**
+- Access to the **Sahayog IT Software Team**'s internal development environment.
 
 ---
 
-### **6. Procurement and Asset Management**
+## About Sahayog New Branch Setup
 
-The procurement process ensures that the required materials and services are acquired for the new branch. The asset management process ensures that everything from office supplies to IT infrastructure is tracked and maintained efficiently.
-
-#### **Procurement Process**
-
-| **Step**                  | **Details**                                          |
-|---------------------------|------------------------------------------------------|
-| **Vendor Selection**       | Choose reliable vendors who provide quality services at competitive prices. |
-| **Contract Finalization**  | Finalize vendor contracts and ensure all legal requirements are met. |
-| **Procurement Tracking**   | Track procurement progress and ensure timely delivery of goods and services. |
-
-#### **Asset Management**
-
-| **Step**                     | **Details**                                          |
-|------------------------------|------------------------------------------------------|
-| **Asset Acquisition**         | Acquire necessary hardware, furniture, and office supplies for the branch. |
-| **Asset Tagging & Tracking**  | Tag and track assets using the **ERPNext System** to ensure proper management and avoid loss. |
-| **Maintenance**               | Schedule periodic maintenance for key assets to ensure functionality. |
+The **Sahayog New Branch Setup** project is built as a **custom solution** tailored specifically for Sahayog’s new branch expansions. This module leverages the **ERPNext Project Management module** and is extended with custom processes and workflows designed to fit the organization’s requirements.
 
 ---
 
-### **7. Reporting and Communication**
+## Customizations in Sahayog New Branch Setup
 
-Effective communication and reporting are essential for the success of the project. The following reports will be generated regularly:
+### 1. **Custom Project Workflow**
+   - A dedicated project is created for each new branch setup.
+   - Key stages of the setup process are broken into discrete tasks, ensuring clear accountability.
+   - Tasks are assigned to appropriate employees based on their roles.
 
-| **Report Type**             | **Frequency**           | **Responsible**                    |
-|-----------------------------|-------------------------|------------------------------------|
-| **Progress Reports**         | Weekly                  | **Sahayog IT Software Team**       |
-| **Financial Reports**        | Monthly                 | **CFO - Bhatia Sir**              |
-| **Inauguration Readiness**   | Pre-Inauguration        | **Omair Khan Sir** and **Marketing Team** |
+### 2. **Doctype: Project**
+   - A **Project** document is created for each new branch.
+   - **Purpose**: To track high-level project details such as timelines, milestones, and status updates.
+
+**Fields Included:**
+- **Project Name**: The new branch’s name.
+- **Branch Location**: Location of the new branch (city/area).
+- **Expected Start Date** and **Expected End Date**: For tracking project timelines.
+- **Notes**: Any special instructions or additional information.
+
+### 3. **Doctype: Task**
+   - Tasks are created for each key activity in the branch setup process.
+   - **Purpose**: To break down the project into smaller, manageable activities.
+
+**Fields Included:**
+- **Task Name**: Name of the task.
+- **Assigned To**: Employee responsible for completing the task.
+- **Status**: Current status of the task (e.g., Open, Working, Completed, Cancelled).
+- **Start Date** and **End Date**: The scheduled timeline for the task.
+- **Project Link**: Link back to the parent project.
+
+### 4. **Custom Reports**
+   - Reports are developed to track the progress of tasks and project completion.
+   - These reports help stakeholders keep track of the branch setup status.
+
+**Examples of Reports:**
+- **Task Status Report**: Summary of the current status of all tasks.
+- **Branch Setup Timeline**: Overview of task deadlines and timelines.
+- **Completion Report**: Shows how much of the project has been completed and pending.
+
+### 5. **Custom Workspace**
+   - A dedicated **Workspace** created for quick navigation of the New Branch Setup project.
+   - Provides easy access to tasks, reports, and project-related documents.
+
+**Workspace Includes:**
+- **Project Dashboard**
+- **Task List**
+- **Reports**
+- **Milestone Tracking**
 
 ---
 
-### **8. Final Handover and Inauguration**
+## Installation and Setup
 
-The final handover of the branch to the business team ensures that all systems, infrastructure, and staff are ready for daily operations. The inauguration event is the final step in the project, ensuring that everything is ready for the public.
+1. **Install the Frappe Framework**:
+   - Ensure that you have a compatible Frappe Framework setup (version-15).
 
-| **Milestone**                  | **Responsible**                    | **Details**                                          |
-|---------------------------------|------------------------------------|------------------------------------------------------|
-| **Final Handover to Business Team** | **Omair Khan Sir**                | Ensure readiness of infrastructure, IT systems, and staff. |
-| **Inauguration Event**         | **Omair Khan Sir** and **Marketing Team** | Organize and execute the inauguration event.             |
+2. **Install ERPNext**:
+   - Use the Frappe command to install ERPNext’s project management module.
 
----
+3. **Clone the New Branch Setup App**:
+   - Clone the custom app developed for the New Branch Setup project:
+     ```bash
+     git clone https://github.com/sahayog/sahayog_new_branch_setup.git
+     ```
 
-### **9. Conclusion**
+4. **Install Custom Modules**:
+   - Run the necessary installation commands for any custom modules created for the project:
+     ```bash
+     bench --site your_site_name install-app sahayog_new_branch_setup
+     ```
 
-The **New Branch Setup Project** is designed to ensure a smooth transition from planning to execution. Every task, from property acquisition to the final handover, is tracked and managed in the **Project Management System**. With dedicated teams and clear roles, the project will be completed efficiently and on time, ensuring a successful launch of the new branch.
-
----
-
-### **10. Acknowledgments**
-
-| **Team**                  | **Contribution**                           |
-|---------------------------|--------------------------------------------|
-| **Sahayog IT Software Team** | Development and management of the **Project Management System**. |
-| **Omair Khan Sir**         | Oversees task execution and project management. |
-| **CFO - Bhatia Sir**       | Financial oversight and ensuring project stays within budget. |
+5. **Configure User Permissions**:
+   - Set up user permissions to ensure only authorized users can access or modify certain tasks and projects.
 
 ---
 
-### **11. Note:**
+## Tutorial
 
-This project is currently in the **development process**. Changes and updates can be made to tasks, responsibilities, and timelines as the project evolves. The team will remain flexible to adjustments based on ongoing feedback, progress, and unforeseen requirements. All stakeholders will be informed of any updates or changes.
+### 1. **Create a New Branch Project**
+   - Navigate to the **Project Module** in the ERPNext interface.
+   - Click **New Project**.
+   - Fill in the required fields such as **Project Name**, **Location**, **Start Date**, and **End Date**.
+   - Save the project.
+
+### 2. **Assign Tasks**
+   - Go to the **Tasks** section within the project.
+   - Create tasks such as **Manpower Recruitment**, **Vendor Allocation**, and others.
+   - Assign the task to the respective employee by selecting from the **Assigned To** dropdown.
+   - Set the task’s **Start Date**, **End Date**, and **Status**.
+
+### 3. **Track Progress**
+   - Monitor the progress of tasks from the **Task List** under the project.
+   - View reports like **Task Status Report** and **Completion Report** to stay updated on the project’s progress.
+
+### 4. **Final Handover**
+   - Once all tasks are completed and the project is marked as **Ready for Inauguration**, a final handover to the business team is done.
+
+---
+
+## Special Notes
+- **This project is currently under development**. Changes can be made as per the evolving requirements during the project lifecycle.
+- Feedback from the initial deployments will be taken into account to make improvements.
+
+---
+
+### Summary
+
+- This documentation provides an overview of how the **New Branch Setup** project is managed within Sahayog’s system.
+- It covers **Project Creation**, **Task Assignment**, **Tracking**, and **Reports** to help ensure timely completion.
+- The setup is designed to be flexible and scalable, able to accommodate new branches and expansion.
+
+---
+
+For any issues or feedback, please contact the **Project Manager** or **Task Manager**.
