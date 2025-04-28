@@ -74,5 +74,9 @@ These custom fields were added via a patch file, which can be found in the follo
 
 This patch file automates the process of adding these fields to the **CRM Lead** Doctype, ensuring consistency and ease of deployment across the system.
 
-## Report
+### Report
+
+### Dashboard 
+
+### Workspace
 
