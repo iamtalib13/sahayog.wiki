@@ -69,3 +69,8 @@ The following **custom fields** were added to the **CRM Lead** Doctype:
   - **Options**: Branch
 
 These custom fields ensure that each lead is associated with the correct product, product name, and the branch of the person who created the lead, enabling more efficient tracking and management of leads.
+
+These custom fields were added via a patch file, which can be found in the following [GitHub link](https://github.com/iamtalib13/sahayog/blob/version-15/sahayog/patches/custom_fields/add_custom_fields_for_lead.py).
+
+This patch file automates the process of adding these fields to the **CRM Lead** Doctype, ensuring consistency and ease of deployment across the system.
+
