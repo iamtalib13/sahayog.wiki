@@ -146,4 +146,21 @@ Upcoming additions:
 
 This will allow all sales team members to access CRM features from a centralized workspace.
 
+**Key Features in the Workspace:**
+
+1. **Shortcut Link to CRM Portal**:
+   - A shortcut link labeled **CRM Portal** allows users to easily navigate to the CRM portal.
+   - **Link**: [CRM Portal](#)
+
+2. **Status Wise Leads**:
+   - A **chart** that shows the distribution of leads according to their current status (e.g., Pending, Converted, etc.).
+   - **Chart Name**: Status Wise Leads
+
+3. **Conversion Rate Report**:
+   - A **chart** displaying the lead conversion rate, showing the percentage of converted leads in comparison to the total number of leads.
+   - **Chart Name**: Conversion Rate Report
+
+
+
+
 
