@@ -34,6 +34,12 @@ All necessary components like custom DocTypes, scripts, and pages were developed
 
 ### Doctypes
 
+The following **custom doctypes** are created under the **SCRM** module:
+
+- **Product**: Manages products with fields like **Product Code** and **Product Name**.
+
+
+
 ### Custom Fields
 
 
