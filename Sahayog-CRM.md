@@ -12,7 +12,7 @@ Key goals:
 - Manage product-wise lead mapping
 - Increase team productivity through centralized management
 
-Built using:
+## Prerequisites
 - Frappe Framework (branch - version-15)
 - Frappe CRM (branch - main)
 - Python
