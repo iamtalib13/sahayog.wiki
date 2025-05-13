@@ -80,55 +80,56 @@ The following **custom fields** were added to the **CRM Lead** Doctype:
     "insert_after": "custom_product_name",
     "options": "Branch",
     "ignore_user_permissions": true
-  }
+  },
  {
-                "label": "Escalation Matrix",
-                "fieldname": "custom_escalation_matrix",
-                "fieldtype": "Table",
-                "insert_after": "custom_lead_owner_branch",
-                "options": "Escalation Matrix",
+    "label": "Escalation Matrix",
+    "fieldname": "custom_escalation_matrix",
+    "fieldtype": "Table",
+    "insert_after": "custom_lead_owner_branch",
+    "options": "Escalation Matrix",
                 
-             },
-             {
-                "label": "Escalated To",
-                "fieldname": "custom_escalated_to",
-                "fieldtype": "Data",
-                "insert_after": "custom_escalation_matrix",
-                "ignore_user_permissions": True,
+   },
+   {
+    "label": "Escalated To",
+    "fieldname": "custom_escalated_to",
+    "fieldtype": "Data",
+    "insert_after": "custom_escalation_matrix",
+    "ignore_user_permissions": True,
 
-             },
-             {
-                "label": "Escalated To User",
-                "fieldname": "custom_escalated_to_user",
-                "fieldtype": "Data",
-                "insert_after": "custom_escalated_to",
-                "ignore_user_permissions": True,
-             },
+   },
+   {
+    "label": "Escalated To User",
+    "fieldname": "custom_escalated_to_user",
+    "fieldtype": "Data",
+    "insert_after": "custom_escalated_to",
+    "ignore_user_permissions": True,
+   },
 
-                { 
-                "label": "Customer Type",
-                "fieldname": "custom_customer_type",
-                "fieldtype": "Select",  
-                "insert_after": "custom_escalated_to_user",
-                "options": "\nIndividual\nCorporate",
+   { 
+     "label": "Customer Type",
+     "fieldname": "custom_customer_type",
+     "fieldtype": "Select",  
+     "insert_after": "custom_escalated_to_user",
+     "options": "\nIndividual\nCorporate",
 
-                },
+   },
 
-                {
-                    "label": "Zone",
-                    "fieldname": "custom_zone",
-                    "fieldtype": "Link",
-                    "insert_after": "custom_customer_type",
-                    "options": "Zone",
-                },
+   {
+     "label": "Zone",
+     "fieldname": "custom_zone",
+     "fieldtype": "Link",
+     "insert_after": "custom_customer_type",
+     "options": "Zone",
+   },
 
-                {
-                    "label": "Region",
-                    "fieldname": "custom_region",
-                    "fieldtype": "Link",
-                    "insert_after": "custom_zone",
-                    "options": "Region",
-                }
+  {
+    "label": "Region",
+    "fieldname": "custom_region",
+    "fieldtype": "Link",
+    "insert_after": "custom_zone",
+    "options": "Region",
+  }
+ 
 ]
 ```
 
