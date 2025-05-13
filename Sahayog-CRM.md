@@ -189,6 +189,8 @@ In the Sahayog CRM portal, two primary lead views have been created:
   - Leads owned by the logged-in user.
 - **Assigned To Me**
   - Leads assigned to the logged-in user via the `_assign` field.
+- **Escalated Leads
+  - Leads escalated to logged-in user via custom_escalated_to_user field.
 
 Both views are presented in a customized portal page under the CRM module for quick user access.
 
